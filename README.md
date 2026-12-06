@@ -22,4 +22,4 @@ Enter the ingredients you have in your fridge and Cookify uses a **K-Nearest Nei
 2. Run `pip install -r requirements.txt`
 3. Download `RAW_recipes.csv` from [Food.com dataset on Kaggle](https://www.kaggle.com/datasets/shuyangli94/food-com-recipes-and-user-interactions) and place in root folder
 4. Run `python3 app.py`
-5. Open `http://127.0.0.1:5000`
+5. Open `http://127.0.0.1:5002`
