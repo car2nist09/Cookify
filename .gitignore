@@ -1,0 +1,4 @@
+RAW_recipes.csv
+__pycache__/
+*.pyc
+.DS_Store
