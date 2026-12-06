@@ -64,4 +64,4 @@ def recipes():
     return render_template('Recipies.html', recipes=results, user_input=user_input, unknown=unknown)
 
 if __name__ == '__main__':
-    app.run(debug=True)
+    app.run(debug=True, port=5002)
