@@ -8,7 +8,9 @@ import ast
 app = Flask(__name__)
 
 print("Loading recipes...")
-df = pd.read_csv('RAW_recipes.csv')
+import os
+CSV = 'recipes.csv' if os.path.exists('recipes.csv') else 'RAW_recipes.csv'
+df = pd.read_csv(CSV)
 df = df[['name', 'ingredients']].dropna()
 df = df.head(5000)
 
