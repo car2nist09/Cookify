@@ -5,7 +5,7 @@ css* {
 }
 
 body {
-    background: rgb(58, 58, 58);
+    background: white;
     color: white;
     font-family: "Helvetica Neue", Helvetica, Arial;
 }
@@ -66,3 +66,15 @@ footer {
     background: black;
     padding: 10px 20px;
 }
+header { position: relative; }
+header .cta {
+    position: absolute; left: 4.6%; bottom: 14%;
+    background: #e67e22; color: white; padding: 18px 34px;
+    border-radius: 12px; font-size: 20px; font-weight: 600;
+    box-shadow: 0 6px 18px rgba(230,126,34,0.35);
+}
+header .cta:hover { background: #d35400; }
+.cta-note { position: absolute; left: 4.6%; bottom: 9%; margin: 0; color: #777; font-size: 14px; }
+nav a { font-size: 18px; font-weight: 500; }
+header.short { background-image: none; background-color: #f5f0eb; height: auto; }
+section { min-height: 70vh; }
