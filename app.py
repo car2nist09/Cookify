@@ -22,7 +22,7 @@ def parse_ingredients(ing_str):
 
 df['ingredients_list'] = df['ingredients'].apply(parse_ingredients)
 
-mlb = MultiLabelBinarizer()
+mlb = MultiLabelBinarizer(sparse_output=True)
 ingredient_matrix = mlb.fit_transform(df['ingredients_list'])
 
 print("Training KNN model...")
